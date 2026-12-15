@@ -36,7 +36,7 @@ with tabs[0]:
     show_table("top_10_batters.csv", "Top 10 batters")
     show_table("top_10_strike_rates_50_balls.csv", "Strike rate leaders (minimum 50 balls)")
     show_table("boundary_run_leaders.csv", "Boundary run leaders")
-    for image in ("top_batters_runs.png", "top_strike_rates.png", "boundary_runs.png"):
+    for image in ("top_batters_runs.png", "top_strike_rates.png", "top_fours_sixes.png", "boundary_runs.png"):
         path = root / "visualizations" / image
         if path.is_file():
             st.image(str(path), width="stretch")
@@ -44,7 +44,7 @@ with tabs[1]:
     show_table("team_wins.csv", "Team wins")
     show_table("chasing_vs_batting_first.csv", "Chasing versus batting first")
     show_table("highest_scorer_per_match.csv", "Highest scorer in each match")
-    for image in ("team_wins.png", "chasing_vs_first.png"):
+    for image in ("team_wins.png", "highest_scorer_per_match.png", "chasing_vs_first.png"):
         path = root / "visualizations" / image
         if path.is_file():
             st.image(str(path), width="stretch")

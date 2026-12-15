@@ -97,6 +97,3 @@ The dashboard displays the generated analysis tables, charts, and report. If out
 - The supplied CSV does **not** contain bowling overs or runs conceded. Bowling economy rates therefore cannot be calculated and are shown as unavailable.
 - The match-impact score is an available-data index, not a complete all-round rating. Its formula and included components are documented in the generated report.
 
-## Academic project
-
-- This project is of (BCA57205) Machine Learning of 5th sem of MD MOSHARRAF ANSARI.

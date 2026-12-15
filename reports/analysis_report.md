@@ -205,6 +205,8 @@ Score = 100 × (40% run percentile + 25% strike-rate percentile + 15% four perce
 
 ## Generated charts
 
+- `visualizations/top_fours_sixes.png`
+- `visualizations/highest_scorer_per_match.png`
 - `visualizations/top_batters_runs.png`
 - `visualizations/top_strike_rates.png`
 - `visualizations/team_wins.png`

@@ -64,6 +64,7 @@ def run_analysis(dataset_path: Path | None = None) -> dict[str, object]:
         performance,
         impact,
         root / "visualizations",
+        match_scorers,
     )
 
     credited_count = int(data["_Bowler"].notna().sum())
